@@ -5,7 +5,7 @@ _meme-azon_, modeled after the e-commerce giant [Amazon](https://amazon.com/), i
 ## [MVP Feature List](https://github.com/nathanieldcooke/meme-azon/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product(MVP).
 
-## [Database Schema](https://github.com/rsdimatulac/SlackX/wiki/Database-Schema)
+## [Database Schema](https://github.com/nathanieldcooke/meme-azon/wiki/Database-Schema)
 SQLAlchemy Database Schema.
 
 ## [API Routes](https://github.com/nathanieldcooke/meme-azon/wiki/API-Routes)
