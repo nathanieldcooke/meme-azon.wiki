@@ -8,7 +8,7 @@ about
 
 memes
 ### `/memes`
-[[/images/memes-wire.png|Database Schema]]
+[[/images/memes-wireframe.png|Database Schema]]
 
 menu -> on memes page
 [[/images/menu-wire.png|Database Schema]]
