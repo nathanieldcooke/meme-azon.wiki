@@ -7,14 +7,14 @@
 
 ## 2. Cart
 - users can:
-- C: add items to cart
-- R: see items in cart
-- U: update quantity of a particular item in cart
-- D: remove items from cart.
+- C: add memes to cart
+- R: see memes in cart
+- U: update quantity of a particular meme in cart
+- D: remove memes from cart.
 
 ## 3. Reviews:
 - users can:
-- C: leave reviews on items they've purchased
+- C: leave reviews on memes they've purchased
 - R: see reviews they've left
-- U: can update reviews on items
-- D: can delete reviews they've left on items
+- U: can update reviews on memes
+- D: can delete reviews they've left on memes
