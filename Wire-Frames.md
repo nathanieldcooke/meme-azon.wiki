@@ -11,4 +11,5 @@ memes
 [[/images/memes-wireframe.png|Database Schema]]
 
 menu -> on memes page
+
 [[/images/menu-wire.png|Database Schema]]
