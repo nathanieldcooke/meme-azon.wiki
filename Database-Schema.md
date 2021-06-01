@@ -1,0 +1,1 @@
+[[/images/db-schema.png|Database Schema]]
