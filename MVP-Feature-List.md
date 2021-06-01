@@ -1,5 +1,4 @@
 # Feature List
-_SlackX_, a pixel perfect [Slack](https://slack.com/) clone, is a single page communication platform that allows users to share messages in public and private channels.
 
 ## 1. User Authentication
 - Logged in users can sign up, log in and log out.
@@ -8,14 +7,14 @@ _SlackX_, a pixel perfect [Slack](https://slack.com/) clone, is a single page co
 
 ## 2. Cart
 - users can:
-- C: add items to cart
-- R: see items in cart
-- U: update quantity of a particular item in cart
-- D: remove items from cart.
+- C: add memes to cart
+- R: see memes in cart
+- U: update quantity of a particular meme in cart
+- D: remove memes from cart.
 
 ## 3. Reviews:
 - users can:
-- C: leave reviews on items they've purchased
+- C: leave reviews on memes they've purchased
 - R: see reviews they've left
-- U: can update reviews on items
-- D: can delete reviews they've left on items
+- U: can update reviews on memes
+- D: can delete reviews they've left on memes
