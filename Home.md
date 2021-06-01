@@ -2,7 +2,7 @@
 
 _meme-azon_, modeled after the e-commerce giant [Amazon](https://amazon.com/), is a lite e-commerce platform; allowing users to purchase the spiciest memes around.
 
-## [Feature List](https://github.com/rsdimatulac/SlackX/wiki/Feature-List)
+## [MVP Feature List](https://github.com/nathanieldcooke/meme-azon/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product(MVP).
 
 ## [Database Schema](https://github.com/rsdimatulac/SlackX/wiki/Database-Schema)
