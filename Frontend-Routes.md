@@ -11,7 +11,7 @@
 - Returns the `About` page
 - Bio of the Software Developer(me)
 
-## Channels or Direct Messages
+## Memes
 ### `/memes`
 - Returns the inventory of memes to purchase
 - Meme details, cart, and checkout will be modals
