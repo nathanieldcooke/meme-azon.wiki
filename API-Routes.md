@@ -11,7 +11,6 @@
 
 ### `memes`
 * GET /api/memes/ - fetch all memes available for purchase
-* GET /api/memes/:category - fetch all memes of a particular category
 
 ### `cart`
 * GET /api/cart/memes - Fetch memes in users cart
