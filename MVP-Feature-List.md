@@ -18,3 +18,10 @@
 - R: see reviews they've left
 - U: can update reviews on memes
 - D: can delete reviews they've left on memes
+
+## 4. Purchases:
+- users can:
+- C: make a purchase
+- R: see a purchase history
+- U: n/a
+- D: n/a
