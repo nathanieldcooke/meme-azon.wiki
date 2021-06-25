@@ -23,3 +23,7 @@
 * POST /api/reviews - Add review to prior purchased meme
 * PATCH /api/reviews/:id - Edit a review, the user has left
 * DELETE /api/reviews/:id - Delete a review, the user has left
+
+### `purchases`
+* GET /api/purchases - Fetch all purchases
+* POST /api/purchases - Add purchases to purchase history
